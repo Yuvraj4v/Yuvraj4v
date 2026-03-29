@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Yuvraj Chauhan 👋
 
-<!--
-**Yuvraj4v/Yuvraj4v** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student (CGC Jhanjeri)  
+💻 Frontend & Mobile App Developer (React, React Native)  
+🚀 Building real-world projects and improving DSA  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+
+### 🌾 Krishak Marg
+A mobile application to assist farmers with navigation and resources  
+- Built using React Native  
+- Reusable UI components  
+- Clean and scalable frontend  
+
+### 🧠 Smart India Hackathon Project
+- Worked in a team to solve real-world problems  
+- Contributed to frontend and idea design  
+
+---
+
+## 🧠 Skills
+- Languages: C++, JavaScript, C  
+- Frontend: React, HTML, CSS  
+- Mobile: React Native  
+- Tools: Git, GitHub  
+
+---
+
+## 📊 DSA
+- Practicing Data Structures & Algorithms  
+- Solving problems on LeetCode  
+
+---
+
+## 📫 Connect with me
+LinkedIn: www.linkedin.com/in/yuvraj-chauhan-b248l  
+Email: ranayuvraj063@gmail.com
