@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hi, I'm Yuvraj Chauhan 👋</h1>
   <a href="https://github.com/Yuvraj4v">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=3000&amp;pause=1000&amp;color=3B82F6&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Full+Stack+Developer;React+Native+Developer;Problem+Solver+%7C+LeetCode+Enthusiast;Building+Web+%26+Mobile+Applications" alt="Typing introduction" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=3000&amp;pause=1000&amp;color=3B82F6&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Full+Stack+Developer;Problem+Solver+%7C+LeetCode+Enthusiast;Building+Web+%26+Mobile+Applications" alt="Typing introduction" />
   </a>
   <p>
     B.Tech CSE Student at CGC University, Mohali · Full Stack &amp; Mobile Developer · Focused on building practical and scalable applications.
