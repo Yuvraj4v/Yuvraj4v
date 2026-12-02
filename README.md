@@ -117,9 +117,7 @@ Consistently practicing Data Structures & Algorithms in C++, with a focus on eff
 ### 🔥 Contribution Streak
 
 <p align="center">
-  <a href="https://github.com/Yuvraj4v">
-    <img width="75%" src="https://github-readme-streak-stats.herokuapp.com?user=Yuvraj4v&theme=tokyonight&hide_border=true&ring=FFD700&fire=FFD700&currStreakNum=FFD700&currStreakLabel=FFD700&sideNums=7AA2F7&sideLabels=7AA2F7&dates=73DACA" alt="GitHub Streak" />
-  </a>
+  <a href="https://github.com/Yuvraj4v"><img width="75%" src="https://github-readme-stats-fast.vercel.app/api/streak?username=Yuvraj4v&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak" /></a>
 </p>
 
 ### GitHub Statistics
